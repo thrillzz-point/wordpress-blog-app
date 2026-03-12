@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Simple WordPress Blog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Simple WordPress Blog</h1>
+
+      <section class="card">
+        <h2 id="formTitle">Create Post</h2>
+        <form id="postForm">
+          <input type="hidden" id="postId" />
+          <label>
+            Title
+            <input id="title" type="text" required />
+          </label>
+          <label>
+            Content
+            <textarea id="content" rows="6" required></textarea>
+          </label>
+          <button id="submitBtn" type="submit">Publish</button>
+          <button id="cancelBtn" type="button" class="ghost" hidden>Cancel Edit</button>
+          <p id="status"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Posts</h2>
+        <p id="loading" hidden>Loading...</p>
+        <p id="error" class="error" hidden></p>
+        <div id="posts" class="grid"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
